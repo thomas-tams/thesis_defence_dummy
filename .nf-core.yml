@@ -1,0 +1,70 @@
+repository_type: pipeline
+
+nf_core_version: 3.5.2
+
+lint:
+  files_unchanged:
+    - CODE_OF_CONDUCT.md
+    - assets/nf-core-mydummypipeline_logo_light.png
+    - docs/images/nf-core-mydummypipeline_logo_light.png
+    - docs/images/nf-core-mydummypipeline_logo_dark.png
+    - .github/ISSUE_TEMPLATE/bug_report.yml
+    - .github/CONTRIBUTING.md
+    - .github/PULL_REQUEST_TEMPLATE.md
+    - assets/email_template.txt
+    - docs/README.md
+    - .prettierignore
+    - .prettierignore
+    - .prettierignore
+    - .github/CONTRIBUTING.md
+    - .github/CONTRIBUTING.md
+    - assets/sendmail_template.txt
+  nextflow_config: false
+  multiqc_config: false
+  files_exist:
+    - conf/igenomes.config
+    - conf/igenomes_ignored.config
+    - CODE_OF_CONDUCT.md
+    - assets/nf-core-mydummypipeline_logo_light.png
+    - docs/images/nf-core-mydummypipeline_logo_light.png
+    - docs/images/nf-core-mydummypipeline_logo_dark.png
+    - .github/ISSUE_TEMPLATE/config.yml
+    - .github/workflows/awstest.yml
+    - .github/workflows/awsfulltest.yml
+    - CITATIONS.md
+    - .prettierignore
+    - .prettierrc.yml
+    - CHANGELOG.md
+    - conf/igenomes.config
+    - nextflow_schema.json
+    - assets/email_template.html
+    - assets/sendmail_template.txt
+    - assets/email_template.txt
+    - assets/multiqc_config.yml
+  schema_lint: false
+  schema_params: false
+  schema_description: false
+  included_configs: false
+
+template:
+  org: myorg
+  name: mydummypipeline
+  description: yee
+  author: Thomas
+  version: 1.0.0dev
+  force: true
+  outdir: /tmp/nfcore_create_0x9sqnie
+  skip_features:
+    - igenomes
+    - code_linters
+    - gitpod
+    - multiqc
+    - nf_schema
+    - email
+    - changelog
+    - nf_core_configs
+    - citations
+    - codespaces
+    - slackreport
+    - adaptivecard
+  is_nfcore: false

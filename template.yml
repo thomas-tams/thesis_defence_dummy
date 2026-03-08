@@ -1,0 +1,19 @@
+author: Thomas
+description: yee
+force: true
+name: mydummypipeline
+org: myorg
+skip_features:
+- igenomes
+- code_linters
+- gitpod
+- multiqc
+- nf_schema
+- email
+- changelog
+- nf_core_configs
+- citations
+- codespaces
+- slackreport
+- adaptivecard
+version: 1.0.0dev
